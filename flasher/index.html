@@ -302,7 +302,7 @@
       elFooterVer.textContent  = data.version  || '—';
       elFooterDate.textContent = data.published || '—';
       if (data.repo) {
-        elFooterLink.href = `https://github.com/${data.repo}/releases/tag/${data.version}`;
+        elFooterLink.href = `https://github.com/${data.repo}/releases/latest`;
       }
       elFooter.style.display = '';
     }

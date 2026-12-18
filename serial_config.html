@@ -2602,7 +2602,7 @@ _fModal.addEventListener('show.bs.modal', async () => {
         : ` &nbsp;<span class="text-warning">⬆ connected device is on ${detectedFwVersion}</span>`;
     }
     const link = _fTargetsData.repo
-      ? ` &nbsp;<a href="https://github.com/${_fTargetsData.repo}/releases/tag/${tag}" target="_blank" rel="noopener" style="font-size:0.8rem">view on GitHub</a>`
+      ? ` &nbsp;<a href="https://github.com/${_fTargetsData.repo}/releases/latest" target="_blank" rel="noopener" style="font-size:0.8rem">view on GitHub</a>`
       : '';
     _fRelText.innerHTML = 'Latest release <strong>' + tag + '</strong>' +
       (date ? ' &mdash; ' + date : '') + compare + link;
